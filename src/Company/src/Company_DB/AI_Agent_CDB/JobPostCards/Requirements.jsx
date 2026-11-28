@@ -21,7 +21,7 @@ const Requirement=()=>{
           
     ]
     return(
-        <div  className='flex flex-col gap-3'>
+        <div  className='flex flex-col gap-3 flex-wrap'>
                <h2 className='text-2xl text-[#1B2340] font-extrabold'>Requirements</h2>
                 <h4 className=' text-[#6B7391] '>What experince and educaion do you need?</h4>
         

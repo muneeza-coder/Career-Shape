@@ -1,6 +1,7 @@
 import React, { useContext, useState } from 'react'
-import { Context } from '../../Company_Context/Company_Context.jsx'
-import Employment_detail from './Cards/Employment_details.jsx'
+import { Context } from '../../../Company_Context/Company_Context.jsx'
+import Employment_detail from './Employment_details.jsx'
+
 const JobBasic=()=>{
     const[btnactive,setBtnactive]=useState(null)
      const{ai_curr_act,setAi_curr_act}=useContext(Context)
@@ -17,7 +18,7 @@ const JobBasic=()=>{
           
     ]
     return(
-        <div className='flex flex-col gap-3'>
+        <div className='flex flex-col gap-3 flex-wrap'>
            
                 <h2 className='text-2xl text-[#1B2340] font-extrabold'>Job basics</h2>
                 <h4 className=' text-[#6B7391] '>Tell me which role you are hiring for</h4>

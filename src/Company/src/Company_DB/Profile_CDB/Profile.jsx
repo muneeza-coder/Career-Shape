@@ -6,7 +6,7 @@ const Profile=()=>{
     const[edit,setEdit]=useState("not")
    
     return(
-        <div className='h-screen w-full  flex flex-col gap-5 px-5  md:px-10 py-15 pb-30'>
+        <div className='h-screen w-full flex flex-col gap-5 px-5  md:px-10 py-15 pb-30'>
             <div className='w-full flex flex-col '>
                 <h1 className='text-3xl text-[#1B2340] font-bold'>My Profile</h1>
                 <p className=' text-[#6B7391]'>Your company and contact details</p>

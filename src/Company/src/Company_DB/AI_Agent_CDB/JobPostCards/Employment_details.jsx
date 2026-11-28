@@ -16,7 +16,7 @@ const Employment_detail=()=>{
           
     ]
     return(
-        <div className='flex flex-col gap-3'>
+        <div className='flex flex-col gap-3 flex-wrap'>
            
                 <h2 className='text-2xl text-[#1B2340] font-extrabold'>Employment details</h2>
                 <h4 className=' text-[#6B7391] '>How and where will this peron work.</h4>

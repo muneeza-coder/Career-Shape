@@ -1,18 +1,20 @@
-import React, { useState } from 'react'
+import React, { useContext, useState } from 'react'
 import logo from '../../../assets/logo1.svg'
 import Profile from './Profile_CDB/Profile.jsx'
 import Overview from './Overview_CDB/Overview.jsx'
 import Candidates from './Candidates_CDB/Candidates.jsx'
 import Jobs from './Jobs_CDB/Jobs.jsx'
 import AIAgent from './AI_Agent_CDB/MainAIAgent.jsx'
-import Company_Context  from '../Company_Context/Company_Context.jsx'
+import Post_job from'./AI_Agent_CDB/PostJob.jsx'
 import { LayoutDashboard, UserRound,  Bot, ArrowLeft, LogOut } from "lucide-react"
 import { LuBriefcaseBusiness } from "react-icons/lu";
 import { FaUsers } from "react-icons/fa";
+import { Context } from '../Company_Context/Company_Context.jsx'
 const Sidebar=()=>{
 
     const [click,setClick]=useState('Profile')
     const [Tab,setTab]=useState("Profile")
+    const{PostJob_active,setPostJob_active}=useContext(Context)
     const list=[
         {name:'Profile', icon: <UserRound size={17} strokeWidth={1.5} /> },
         {name:'Overview', icon: <LayoutDashboard size={17} strokeWidth={1.5} />},
@@ -24,9 +26,10 @@ const Sidebar=()=>{
 
     ]
     return(
-        <Company_Context>
-         <div className='flex gap-30 w-full h-screen'> 
-            <div 
+        
+         <div className='flex  w-full h-screen'> 
+         <div className={`${PostJob_active==='Not'?"w-full flex":"hidden"}`}>
+                <div 
              className='md:w-57.5 overflow-x-auto  overflow-y-hidden w-full gap-1 justify-evenly md:justify-start  z-50 bg-white md:h-screen md:overflow-y-auto fixed bottom-0 md:overflow-x-visible md:bottom-auto md:top-0 left-0 md:py-6 px-3 py-3 flex flex-row  flex-nowrap md:flex-col md:gap-3'
             // 'md:w-[230px] w-full gap-1 justify-evenly md:justify-start flex-nowrap z-50 bg-blue-500 md:h-screen md:overflow-y-auto fixed bottom-0 md:overflow-x-visible md:bottom-auto md:top-0 left-0 md:py-6 px-3 py-3 flex flex-row  flex-nowrap md:flex-col md:gap-3'
             >
@@ -51,13 +54,7 @@ const Sidebar=()=>{
                         </div>
                       )
                   })}
-                  {/* <button className={`min-w-max w-full flex flex-nowrap shrink-0 items-start justify-center flex-row gap-3 rounded-xl px-3 py-3 
-                     font-bold hover:cursor-pointer  ${click=== elem.name ?" bg-[#E8ECFF]  text-[#3D5AFE] border-2 border-[#3D5AFE]" : "text-[#6B7391] "} `} 
-                            
-                   onClick={()=>{
-                     
-                   }}
-                  >Logout</button> */}
+                  
 
                 
             
@@ -74,15 +71,20 @@ const Sidebar=()=>{
             <div className={`${Tab==='Jobs'?" flex w-full md:ml-60":"hidden"}`}>
                 <Jobs/>
             </div>
-             <div className={`${Tab==='AI Agent'?" flex w-full md:ml-60":"hidden"}`}>
+            <div className={`${Tab==='AI Agent'?" flex w-full md:ml-60":"hidden"}`}>
                 <AIAgent/>
             </div>
+         </div>
+            
+         <div className={`${PostJob_active==='Active'?" flex w-full ":"hidden"}`}>
+                <Post_job/>
+        </div>
                 
             
             
             
         </div>
-        </Company_Context>
+      
     )
 }
 export default Sidebar

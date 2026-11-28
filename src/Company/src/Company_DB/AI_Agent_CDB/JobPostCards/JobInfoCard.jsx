@@ -57,7 +57,7 @@ const Card=()=>{
                  })}
                   <div  className='border-b border-gray-300 p-2'>
                         <h1  className='text-sm font-bold'>Salary</h1>
-                          <h1 className=' text-gray-500'>{req_min_salary}-{req_max_salary}</h1>
+                        <h1 className=' text-gray-500'>{req_min_salary}-{req_max_salary}</h1>
                         
 
                     </div>

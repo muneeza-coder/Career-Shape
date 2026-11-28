@@ -13,11 +13,13 @@ const Context_CS=(props)=>{
     const[req_skills,setReq_skills]=useState('')
     const[req_min_salary,setReq_min_salary]=useState()
     const[req_max_salary,setReq_max_salary]=useState()
+    const[publish,setPublish]=useState('Post job')
+    const[PostJob_active,setPostJob_active]=useState('Not')
     return(
         <div>
             <Context.Provider value={{active,setActive,dep,setDep,job,setJob,city,setCity,emp_type,setEmp_type ,ai_curr_act,setAi_curr_act
                 ,req_experience,setReq_Experience,req_educaion,setReq_Education,req_skills,setReq_skills,req_min_salary,setReq_min_salary
-                ,req_max_salary,setReq_max_salary
+                ,req_max_salary,setReq_max_salary,publish,setPublish,PostJob_active,setPostJob_active
          }}>
                   {props.children}
             </Context.Provider>

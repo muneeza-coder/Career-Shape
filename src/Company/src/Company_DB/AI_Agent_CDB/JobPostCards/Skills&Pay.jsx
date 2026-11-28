@@ -6,23 +6,9 @@ const SkillsandPay=()=>{
     const{req_skills,setReq_skills}=useContext(Context)
     const{req_min_salary,setReq_min_salary}=useContext(Context)
     const{req_max_salary,setReq_max_salary}=useContext(Context)
-    // const[exp_btnactive,setExp_btnactive]=useState(null)
-    //  const[edu_btnactive,setEdu_btnactive]=useState(null)
-    // const experience_type=[
-    //     {
-    //         'type':['Fresher','1-2 years','3-4 years','5-6 years'
-    //         ]
-    //     }]
-    // const minimum_edu=[
-    //     {
-    //         'type':['MAtric/Intermediate',"Bachelor's degree","Master's degree",'Not required'
-    //         ]
-    //     }
-          
-          
-    // ]
+   
     return(
-        <div  className='flex flex-col gap-3'>
+        <div  className='flex flex-col gap-3 flex-wrap'>
                <h2 className='text-2xl text-[#1B2340] font-extrabold'>Skills and Pay</h2>
                 <h4 className=' text-[#6B7391] '>Which skills are required and what will you pay?</h4>
         
@@ -45,11 +31,11 @@ const SkillsandPay=()=>{
                    
                 </div>
                 <div className='flex justify-between items-center'>
-                         <button className='flex items-center py-3 px-5  font-semibold rounded-xl bg-[#E8ECFF]  text-[#3D5AFE]'
+                        <button className='flex items-center py-3 px-5  font-semibold rounded-xl bg-[#E8ECFF]  text-[#3D5AFE]'
                            onClick={()=>setAi_curr_act('Requirements')}
-                         >Back</button>
+                        >Back</button>
                         <button className='flex items-center py-3 px-5  font-semibold rounded-xl bg-[#3D5AFE] text-white'
-                          onClick={()=>setAi_curr_act('')}
+                          onClick={()=>setAi_curr_act('openingandextra')}
                         >Next</button>
                 </div>
            
@@ -58,3 +44,8 @@ const SkillsandPay=()=>{
     )
 }
 export default SkillsandPay
+
+//  {'title':['Job Title','Department','City','Employment type','Required Experience','Required Skills' ,'Salary' ],
+//           'value':[job,dep,city,emp_type,req_experience,req_educaion,req_skills,req_min_salary,req_max_salary],
+          
+//         }
