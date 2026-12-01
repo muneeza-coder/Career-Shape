@@ -65,7 +65,7 @@
 // export default Admincompanies
 import React, { useState } from 'react'
 import Adcompcard from './Adcompcard'
-import { AdminContexts } from '../AdminContext'
+import { AdminContexts } from '../AdminContext/AdminContext'
 import { useContext } from 'react'
 
 

@@ -1,13 +1,16 @@
 import React from 'react'
 import SidebarAdmin from './SidebarAdmin'
-import AdminContext from './AdminContext'
+import AdminContext from './AdminContext/AdminContext'
+import JobseekerContext from './AdminContext/JobseekerContext'
 
 const AdminDashboard = () => {
     return (
         <AdminContext>
-            <div className='flex'>
-                <SidebarAdmin />
-            </div>
+            <JobseekerContext>
+                <div className='flex'>
+                    <SidebarAdmin />
+                </div>
+            </JobseekerContext>
 
         </AdminContext>
     )

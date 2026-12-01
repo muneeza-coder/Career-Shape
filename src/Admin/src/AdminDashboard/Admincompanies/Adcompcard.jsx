@@ -422,7 +422,7 @@
 
 // export default Adcompcard
 import React, { useContext, useState, useEffect } from 'react'
-import { AdminContexts } from '../AdminContext'
+import { AdminContexts } from '../AdminContext/AdminContext'
 const Adcompcard = () => {
     const { searchComp, setsearchComp, allcards, setallcards, verfied, setverified, showCards, setshowCards, pending, setpending, rejected, setrejected } = useContext(AdminContexts)
 
@@ -449,14 +449,17 @@ const Adcompcard = () => {
     }, [list]);
 
     const filterList = list.filter(el =>
-        showCards === "all" || showCards === el.status || searchComp === el.Name
+
+        // showCards === "all" || showCards === el.status|| (el.Name.toLowerCase().includes(searchComp.toLowerCase())&&showCards===el.status)
+        (el.Name.toLowerCase().includes(searchComp.toLowerCase()) && showCards === "all") || (el.Name.toLowerCase().includes(searchComp.toLowerCase()) && showCards === el.status)
+
     )
     console.log(filterList)
     const lowershowcards = showCards.toLowerCase()
     return (
         // <div className={`w-full  grid   gap-4  justify-between`}>
         <div className="flex flex-col">
-            {filterList.length === 0 || && (
+            {filterList.length === 0 && (
                 <p className="h-[200px] text-[#6B7391] rounded-xl text-lg  w-full flex items-center justify-center bg-white border border-gray-200">No {lowershowcards} companies available</p>
             )}
             <div className={`flex flex-col w-full lg:grid lg:grid-cols-2 xl:grid-cols-3  gap-4  md:justify-center lg:justify-between `}>
@@ -464,7 +467,7 @@ const Adcompcard = () => {
                 {filterList.map((el, indx) => {
                     const checkStatus = list[el.status]
 
-                    return <div className={`gap-4 p-5 h-[290px]  bg-white w-full border border-gray-200 rounded-xl  flex gap-3 flex-col`}>
+                    return <div className={` p-5 h-[290px]  bg-white w-full border border-gray-200 rounded-xl  flex gap-3 flex-col`}>
                         <div className="flex justify-between">
                             <div className="flex gap-3">
                                 <div className="px-4 py-3 rounded-2xl bg-[#E8ECFF] text-[#3D5AFE] text-lg font-bold ">

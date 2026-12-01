@@ -7,6 +7,7 @@ import AdminOverview from './Admin Overview/AdminOverview'
 import AdminModerate from './AdminModerate/AdminModerate'
 import Admincompanies from './Admincompanies/Admincompanies.jsx'
 import AdminJobseeker from './AdminJobseeker/AdminJobseeker.jsx'
+import AdminAgent from './AdminAgent/AdminAgent.jsx'
 const SidebarAdmin = () => {
     const navigate = useNavigate()
     const [active, setactive] = useState("Overview")
@@ -84,6 +85,9 @@ const SidebarAdmin = () => {
             </div>
             <div className={`${tab === "Job seekers" ? "flex flex-col md:ml-60 w-full" : "hidden"}`}>
                 <AdminJobseeker />
+            </div>
+            <div className={`${tab === "AI Agent" ? "flex flex-col md:ml-60 w-full" : "hidden"}`}>
+                <AdminAgent />
             </div>
         </div>
     )
