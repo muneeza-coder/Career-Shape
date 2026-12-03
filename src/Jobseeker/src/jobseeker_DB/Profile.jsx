@@ -54,8 +54,9 @@ const Profile = () => {
         
                  </div>
                 
-                  <div className=' flex flex-col lg:flex-row   gap-5 p-2'>
-                <div className='w-1/2 flex flex-col bg-white gap-10 px-3 py-7 rounded-xl border border-gray-200'>
+                  <div className='flex w-full gap-3'>
+                    <div className='w-full flex flex-col lg:flex-row '>
+                <div className='w-full flex flex-col bg-white gap-10 px-3 py-7 rounded-xl border border-gray-200'>
                   <div className='w-full '>
                     <h1  className='text-2xl font-semibold text-[#1B2340]'>Personal information</h1>
                   </div>
@@ -98,7 +99,7 @@ const Profile = () => {
                        </div>
                   </div>
                    <div className='w-full flex flex-col lg:flex-row gap-10 lg:gap-2'>
-                       <div className='w-full flex flex-col lg:w-1/2 gap-2 '>
+                       <div className='w-full  flex flex-col lg:w-1/2 gap-2 '>
                            <h1  className='text-sm font-bold text-[#1B2340]'>About me</h1>
                            <input type="text" className={`${edit==="click" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
                            <h1 className={`${edit==="not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>Not added</h1>
@@ -119,32 +120,52 @@ const Profile = () => {
                   </div> */}
                 </div>
                 </div>
-                 <div className=' w-full lg:w-1/2 h-fit flex flex-col gap-3 p-3 bg-white rounded-xl border border-gray-200'>
-                     <div className='w-full pb-3 '>
+                <div className='w-full flex flex-col gap-3'>
+                 <div className=' w-full  h-fit flex flex-col gap-3 p-3 bg-white rounded-xl border border-gray-200'>
+                    <div className='w-full pb-3 '>
                         <h1 className='text-2xl font-semibold text-[#1B2340]'>Account</h1>
-                     </div>
-                     <div className='w-full flex flex-row justify-between gap-3'>
-                         <div className='flex flex-col gap-2'>
-                           <h1  className=' font-bold text-[rgb(27,35,64)]'>Account type</h1>
-                           <h5  className='text-sm text-[#6B7391]'>Job seeker</h5>
-                         </div>
-                         
-                         <div  className='flex flex-col justify-center items-center' >
+                    </div>
+                    <div className='w-full flex flex-col justify-between gap-3'>
+                        <div className='w-full flex justify-between items-center'>
+                            <div className='flex flex-col gap-2'>
+                               <h1  className=' font-bold text-[rgb(27,35,64)]'>Account type</h1>
+                               <h5  className='text-sm text-[#6B7391]'>Job seeker</h5>                          
+                            </div>
+                               <p className=' text-sm font-normal text-blue-500 rounded-lg bg-blue-100  px-2 py-1'>Seeker</p>
+
+                        </div>
+                         {/* <div  className='flex flex-col justify-center items-center' >
                             <button className='text-[#3D5AFE] bg-blue-100  px-3 py-2 rounded-xl  text-sm font-semibold'>Seeker</button>
-                         </div>
-                     </div>
-                   
-                     <div className='w-full flex flex-col gap-3 border-t border-t-gray-200 p-2' >
-                           <h1 className=' font-bold text-[#1B2340]'>Email</h1>
-                           <h2 className='text-sm text-[#6B7391]'>myemail</h2>
-                     </div>
-                   
-                     <div className='w-full flex flex-col border-t border-t-gray-200 gap-3 p-2'>
-                           <h1 className=' font-bold text-[#1B2340]'>Last login</h1>
-                           <h3 className='text-sm text-[#6B7391]'></h3>
-                     </div>
-                   
+                         </div> */}
+                        
+                        <div className='w-full flex flex-col gap-3 border-t border-t-gray-200 p-2' >
+                                <h1 className=' font-bold text-[#1B2340]'>Email</h1>
+                                <h2 className='text-sm text-[#6B7391]'>demo@careershop.com</h2>
+                        </div>
+                        <div className='w-full flex flex-col border-t border-t-gray-200 gap-3 p-2'>
+                                <h1 className=' font-bold text-[#1B2340]'>Last login</h1>
+                                <h3 className='text-sm text-[#6B7391]'></h3>
+                        </div>
+                    </div>
                 </div>
+                <div className=' w-full  h-fit flex flex-col gap-3 p-3 bg-white rounded-xl border border-gray-200'>
+                   <div className='w-full pb-3 '>
+                        <h1 className='text-2xl font-semibold text-[#1B2340]'>My skills</h1>
+                        <p className='text-sm text-[#6B7391] py-5 '>No skills yet</p>
+                        <p className='text-sm text-[#6B7391]'>Edit your skills in the CV tab</p>
+                    </div>
+                </div>
+            </div>
+                    {/* <div className=' w-full  h-fit flex flex-col gap-3 p-3 bg-white rounded-xl border border-gray-200'>
+                <div className='w-full pb-3 '>
+                        <h1 className='text-2xl font-semibold text-[#1B2340]'>My skills</h1>
+                        <p className='text-sm text-[#6B7391] py-5 '>No skills yet</p>
+                        <p className='text-sm text-[#6B7391]'>Edit your skills in the CV tab</p>
+                     </div>
+                     </div> */}
+                    </div>
+                   
+                     
 
     </div>
     
