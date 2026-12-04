@@ -144,6 +144,11 @@ import Company_DB from './Company/src/Company_DB/MainDB.jsx'
 import AdminProfile from "./Admin/src/AdminDashboard/AdminProfile/AdminProfile.jsx"
 import AdminDashboard from './Admin/src/AdminDashboard/AdminDashboard.jsx'
 import MainPart from './Splash Screen/MainPart.jsx'
+import AdminOverview from './Admin/src/AdminDashboard/Admin Overview/AdminOverview.jsx'
+import AdminModerate from './Admin/src/AdminDashboard/AdminModerate/AdminModerate.jsx'
+import Admincompanies from './Admin/src/AdminDashboard/Admincompanies/Admincompanies.jsx'
+import AdminJobseeker from './Admin/src/AdminDashboard/AdminJobseeker/AdminJobseeker.jsx'
+import AdminAgent from './Admin/src/AdminDashboard/AdminAgent/AdminAgent.jsx'
 
 const App = () => {
   return (
@@ -154,6 +159,14 @@ const App = () => {
       <Routes>
         <Route path='/' element={<MainPart />} />
         <Route path='home' element={<Main />} />
+        <Route path="admin-overview" element={<AdminOverview />} />
+        <Route path="admin-profile" element={<AdminProfile />} />
+        <Route path="admin-moderate" element={<AdminModerate />} />
+        <Route path="admin-companies" element={<Admincompanies />} />
+        <Route path="admin-jobseeker" element={<AdminJobseeker />} />
+        <Route path="admin-ai-agent" element={<AdminAgent />} />
+
+
 
         <Route path='/Signup' element={<Signup1 />} />
         <Route path='/login' element={<Login1 />} />
