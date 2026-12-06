@@ -6,9 +6,16 @@ const JobseekerContext = (props) => {
     const [disablej, setdisablej] = useState("")
     const [search, setsearch] = useState("")
     const [showCardsj, setshowCardsj] = useState("all")
-
+    const [job, setjob] = useState([
+        {
+            "skills": ["react",
+                "css",
+                "typescript",
+                "testing"]
+        }
+    ])
     return (
-        <jobseekeradcontext.Provider value={{ search, setsearch, disablej, setdisablej, activej, setactivej, allj, setallj, showCardsj, setshowCardsj }}>
+        <jobseekeradcontext.Provider value={{ job, setjob, search, setsearch, disablej, setdisablej, activej, setactivej, allj, setallj, showCardsj, setshowCardsj }}>
             <div>
                 {props.children}
             </div>

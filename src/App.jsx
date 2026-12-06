@@ -144,6 +144,12 @@ import Company_DB from './Company/src/Company_DB/MainDB.jsx'
 import AdminProfile from "./Admin/src/AdminDashboard/AdminProfile/AdminProfile.jsx"
 import AdminDashboard from './Admin/src/AdminDashboard/AdminDashboard.jsx'
 import MainPart from './Splash Screen/MainPart.jsx'
+import PostJob from './Company/src/Company_DB/AI_Agent_CDB/PostJob.jsx'
+import Company_profile from './Company/src/Company_DB/Profile_CDB/Profile.jsx'
+import Company_overview from './Company/src/Company_DB/Overview_CDB/Overview.jsx'
+import Company_jobs from './Company/src/Company_DB/Jobs_CDB/Jobs.jsx'
+import Company_AI_Agent from './Company/src/Company_DB/AI_Agent_CDB/MainAIAgent.jsx'
+import Company_candidates from './Company/src/Company_DB/Candidates_CDB/Candidates.jsx'
 import AdminOverview from './Admin/src/AdminDashboard/Admin Overview/AdminOverview.jsx'
 import AdminModerate from './Admin/src/AdminDashboard/AdminModerate/AdminModerate.jsx'
 import Admincompanies from './Admin/src/AdminDashboard/Admincompanies/Admincompanies.jsx'
@@ -159,25 +165,41 @@ const App = () => {
       <Routes>
         <Route path='/' element={<MainPart />} />
         <Route path='home' element={<Main />} />
-        <Route path="admin-overview" element={<AdminOverview />} />
-        <Route path="admin-profile" element={<AdminProfile />} />
-        <Route path="admin-moderate" element={<AdminModerate />} />
-        <Route path="admin-companies" element={<Admincompanies />} />
-        <Route path="admin-jobseeker" element={<AdminJobseeker />} />
-        <Route path="admin-ai-agent" element={<AdminAgent />} />
+
 
 
 
         <Route path='/Signup' element={<Signup1 />} />
         <Route path='/login' element={<Login1 />} />
         <Route path='/aboutYou' element={<AboutYou />} />
-        <Route path='/sidebar' element={<SideBar />} />
+
         <Route path='/jobseekerprofile' element={<AboutYou />} />
         <Route path='/Company_Detail' element={< Company_detail />} />
-        <Route path='/Company_Dashboard' element={<Company_DB />} />
+        {/* //ye aisey is liya kia hamara side bar be raha or navigation be ho to jo inner ho ga childe route wo outlets mein ho ga so main route stuck raha ga bake change ho ga */}
+        <Route path='/Company_Dashboard' element={<Company_DB />} >
+          <Route path='Company_Overview' element={<Company_overview />} />
+          <Route path='Company_Jobs' element={<Company_jobs />} />
+          <Route path='Company_AI_Agent' element={<Company_AI_Agent />} />
+          <Route path='Company_AI_Agent/Post_Job' element={<PostJob />} />
+          <Route path='Company_Candidates' element={<Company_candidates />} />
+          <Route path='Company_Profile' element={<Company_profile />} />
+        </Route>
+        <Route path='/sidebar' element={<SideBar />} />
         <Route path='/adminprofile' element={<AdminProfile />} />
-        <Route path='/admindashboard' element={<AdminDashboard />} />
+        <Route path='/admindashboard' element={<AdminDashboard />} >
+
+          <Route path="admin-overview" element={<AdminOverview />} />
+          <Route path="admin-profile" element={<AdminProfile />} />
+          <Route path="admin-moderate" element={<AdminModerate />} />
+          <Route path="admin-companies" element={<Admincompanies />} />
+          <Route path="admin-jobseeker" element={<AdminJobseeker />} />
+          <Route path="admin-ai-agent" element={<AdminAgent />} />
+        </Route>
         {/* <Route path="/splashscreen" element={<MainPart />} /> */}
+
+
+
+
       </Routes>
     </div>
   )

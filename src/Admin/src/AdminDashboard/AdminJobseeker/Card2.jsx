@@ -19,7 +19,7 @@ const Card2 = () => {
 
     const filterList = list.filter(el =>
         //   showCardsj === "all" || (el.Name.toLowerCase().includes(search.toLowerCase()) && showCardsj === "all") || (el.Name.toLowerCase().includes(search.toLowerCase()) && showCardsj === el.Status)
-        (el.Name.toLowerCase().includes(search.toLowerCase()) && showCardsj === "all") || (el.Name.toLowerCase().includes(search.toLowerCase()) && showCardsj === el.Status)
+        (el.Email.toLowerCase().includes(search.toLowerCase()) && showCardsj === "all") || (el.Name.toLowerCase().includes(search.toLowerCase()) && showCardsj === "all") || (el.Name.toLowerCase().includes(search.toLowerCase()) && showCardsj === el.Status) || (el.Email.toLowerCase().includes(search.toLowerCase()) && showCardsj === el.Status)
 
     )
     console.log(filterList)
