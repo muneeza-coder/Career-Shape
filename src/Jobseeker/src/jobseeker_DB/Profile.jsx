@@ -9,7 +9,8 @@ const Profile = () => {
                <h3 className="text-[#1B2340] font-extrabold text-3xl">My Profile</h3>
                <p className="text-[#6B7391] text-medium ">Your personal details.</p>
          </div>
-         <div  className='bg-white w-full flex flex-col  justify-between border border-gray-200 px-2 py-4  lg:p-4 rounded-xl '>
+         {/* <div  className='bg-white w-full flex flex-col  justify-between border border-gray-200 px-2 py-4  lg:p-4 rounded-xl '> */}
+         <div className='bg-white w-full flex flex-col sm:flex-row items-center justify-between border border-gray-200 px-2 py-4 lg:p-4 rounded-xl'>
                 <div className='flex flex-row  '>
                     <div className=' w-25 h-25 sm:w-30 sm:h-30 text-4xl flex flex-nowrap  bg-blue-200 text-[#1B2340] rounded-full p-4 items-center justify-center' >
                         <h1 >R</h1>
@@ -26,14 +27,14 @@ const Profile = () => {
                     </div>
                     
                 </div>  
-                <div className='flex flex-col px-5 py-3 gap-3'>
-                          <button className={`${edit==='Not'?"bg-blue-500 text-white":"hidden"}`}
+                <div className='flex items-center flex-row  justify-end sm:justify-end gap-2'>
+                          <button className={`${edit==='Not'?"bg-blue-500 text-white px-3 py-2 rounded-xl text-sm font-semibold":"hidden"}`}
                            onClick={()=>{setEdit('Edit')}}
                           >Edit profile</button>
-                          <button className={`${edit==='Edit'?"bg-blue-500 text-white":"hidden"}`}
+                          <button className={`${edit==='Edit'?"bg-blue-500 text-white px-3 py-2 rounded-xl text-sm font-semibold":"hidden"}`}
                             onClick={()=>{setEdit('Not')}}
                             >Cancel</button>
-                          <button className={`${edit==='Edit'?"bg-blue-500 text-white":"hidden"}`}
+                          <button className={`${edit==='Edit'?"bg-blue-500 text-white  px-3 py-2 rounded-xl text-sm font-semibold":"hidden"}`}
                               onClick={()=>{setEdit('Not')}}
                           >Save changes</button>
                 </div>   
@@ -64,45 +65,45 @@ const Profile = () => {
                   <div className='w-full flex flex-col lg:flex-row gap-10 lg:gap-2'>
                        <div className='w-full flex flex-col lg:w-1/2 gap-2 '>
                            <h1 className='text-sm font-bold text-[#1B2340]'>Full Name</h1>
-                           <input type='text' className={`${edit==="click" ? "  flex  p-2 text-sm  bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
-                           <h1 className={`${edit==="not" ? "text-sm  text-[#1B2340] ":"hidden"}`}> rfft</h1>
+                           <input type='text' className={`${edit==="Edit" ? "  flex  p-2 text-sm  bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
+                           <h1 className={`${edit==="Not" ? "text-sm  text-[#1B2340] ":"hidden"}`}> rfft</h1>
                        </div>
                        <div className='w-full flex flex-col lg:w-1/2 gap-2  '>
                            <h1  className='text-sm font-bold text-[#1B2340]'>Email</h1>
-                           <input type="text" className={`${edit==="click" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
-                           <h1 className={`${edit==="not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>CC company</h1>
+                           <input type="text" className={`${edit==="Edit" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
+                           <h1 className={`${edit==="Not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>CC company</h1>
                        </div>
                   </div>
 
                    <div className='w-full flex flex-col lg:flex-row gap-10 lg:gap-2'>
                        <div className='w-full flex flex-col lg:w-1/2 gap-2 '>
                            <h1  className='text-sm font-bold text-[#1B2340]'>Phone</h1>
-                           <input type='email' className={`${edit==="click" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
-                           <h1 className={`${edit==="not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>Not added</h1>
+                           <input type='email' className={`${edit==="Edit" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
+                           <h1 className={`${edit==="Not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>Not added</h1>
                        </div>
                        <div className='w-full flex flex-col lg:w-1/2 gap-2 '>
                            <h1  className='text-sm font-bold text-[#1B2340]'>City</h1>
-                           <input type='number' className={`${edit==="click" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
-                           <h1 className={`${edit==="not" ? " text-sm  text-[#1B2340] ":"hidden"}`}>Not added</h1>
+                           <input type='number' className={`${edit==="Edit" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
+                           <h1 className={`${edit==="Not" ? " text-sm  text-[#1B2340] ":"hidden"}`}>Not added</h1>
                        </div>
                   </div>
                   <div className='w-full flex flex-col lg:flex-row gap-10 lg:gap-2'>
                        <div className='w-full flex flex-col lg:w-1/2 gap-2 '>
                            <h1  className='text-sm font-bold text-[#1B2340]'>Job title you want</h1>
-                           <input type="text" className={`${edit==="click" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
-                           <h1 className={`${edit==="not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>Not added</h1>
+                           <input type="text" className={`${edit==="Edit" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
+                           <h1 className={`${edit==="Not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>Not added</h1>
                        </div>
                        <div className='w-full flex flex-col lg:w-1/2 gap-2  '>
                            <h1  className='text-sm font-bold text-[#1B2340]'>Expected month salary</h1>
-                           <input type="text" className={`${edit==="click" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
-                           <h1 className={`${edit==="not" ? " text-sm  text-[#1B2340] ":"hidden"}`}>Not added</h1>
+                           <input type="text" className={`${edit==="Edit" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
+                           <h1 className={`${edit==="Not" ? " text-sm  text-[#1B2340] ":"hidden"}`}>Not added</h1>
                        </div>
                   </div>
                    <div className='w-full flex flex-col lg:flex-row gap-10 lg:gap-2'>
                        <div className='w-full  flex flex-col lg:w-1/2 gap-2 '>
                            <h1  className='text-sm font-bold text-[#1B2340]'>About me</h1>
-                           <input type="text" className={`${edit==="click" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
-                           <h1 className={`${edit==="not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>Not added</h1>
+                           <input type="text" className={`${edit==="Edit" ? "  flex p-2 text-sm bg-[#F5F6FA] rounded-xl focus:border-[#3D5AFE] focus:ring-1 focus:ring-[#3D5AFE] outline-none border border-gray-200":"hidden"}`}/>
+                           <h1 className={`${edit==="Not" ? "text-sm  text-[#1B2340]  ":"hidden"}`}>Not added</h1>
                        </div>
                        {/* <div className='w-full flex flex-col lg:w-1/2 gap-2 '>
                            <h1  className='text-sm font-bold text-[#1B2340]'>Company size</h1>
