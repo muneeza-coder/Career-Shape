@@ -35,7 +35,7 @@ const Sidebar = () => {
                 // 'md:w-[230px] w-full gap-1 justify-evenly md:justify-start flex-nowrap z-50 bg-blue-500 md:h-screen md:overflow-y-auto fixed bottom-0 md:overflow-x-visible md:bottom-auto md:top-0 left-0 md:py-6 px-3 py-3 flex flex-row  flex-nowrap md:flex-col md:gap-3'
                 >
                     <img src={logo} className='hidden sm:flex h-10  w-40  mb-3'></img>
-                    <div className='w-full h-1 bg-[#3D5AFE]'></div>
+                    {/* <div className='w-full h-1 bg-[#3D5AFE]'></div> */}
                     {/* <NavLink to={'/Company_Dashboard/Company_profile'}
                   className={`
                                text-xs md:text-[15px] flex-1 min-w-max md:w-full flex flex-nowrap  flex-col items-center justify-center 

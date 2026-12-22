@@ -155,7 +155,7 @@ import AdminModerate from './Admin/src/AdminDashboard/AdminModerate/AdminModerat
 import Admincompanies from './Admin/src/AdminDashboard/Admincompanies/Admincompanies.jsx'
 import AdminJobseeker from './Admin/src/AdminDashboard/AdminJobseeker/AdminJobseeker.jsx'
 import AdminAgent from './Admin/src/AdminDashboard/AdminAgent/AdminAgent.jsx'
-
+import Seeker_dashboard from './Jobseeker/src/jobseeker_DB/Seeker_dashboard.jsx'
 const App = () => {
   return (
 
@@ -165,6 +165,7 @@ const App = () => {
       <Routes>
         <Route path='/' element={<MainPart />} />
         <Route path='home' element={<Main />} />
+        <Route path="jobseekdb" element={<Seeker_dashboard />} />
 
 
 
@@ -196,6 +197,7 @@ const App = () => {
           <Route path="admin-ai-agent" element={<AdminAgent />} />
         </Route>
         {/* <Route path="/splashscreen" element={<MainPart />} /> */}
+
 
 
 

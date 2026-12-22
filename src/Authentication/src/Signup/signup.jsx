@@ -28,9 +28,8 @@ const SignUp = () => {
   return (
 
     // <div className=' w-full px-15 md:flex lg:w-1/2 py-20 lg:px-25 
-    <div className=' w-full flex flex-col px-10 py-10  sm:px-20 sm:py-15  md:px-10 md:py-10  md:w-1/2 lg:py-13 lg:px-10 xl:px-30 2xl:px-35
+    <div className='bg-white w-full flex flex-col px-10 py-10  sm:px-20 sm:py-15  md:px-10 md:py-10  md:w-1/2 lg:py-13 lg:px-10 xl:px-30 2xl:px-35
                xl:py-13
-      bg-transparent  
            '>
       <div className='flex flex-col  w-full h-full  gap-3 items-start'>
         <button className='text-[#6B7391] font-bold flex flex-row gap-2 
