@@ -8,7 +8,7 @@ const ReviewJob=()=>{
             <h4 className=' text-[#6B7391] '>Career Shape AI wrote this draft from your answers. Read it, edit anything you like then publish.</h4>
             <div className='w-full '>
                 
-                <div className=' flex flex-row gap-2 w-auto  '>
+                <div className=' flex flex-row gap-2 w-fit  '>
                     <button
                           className={`  flex flex-row  w-fit rounded-xl
                              cursor-pointer   p-3  items-center  justify-center

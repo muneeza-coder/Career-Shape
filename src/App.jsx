@@ -169,10 +169,9 @@ const App = () => {
               <Route path='Company_Jobs' element={<Company_jobs/>}/>
               <Route path='Company_AI_Agent' element={<Company_AI_Agent/>}/>
               <Route path='Company_AI_Agent/Post_Job' element={<PostJob/>}/>
-               
               <Route path='Company_Candidates' element={<Company_candidates/>}/>
               <Route path='Company_Profile' element={<Company_profile/>}/>
-          </Route>
+        </Route>
         <Route path='/adminprofile' element={<AdminProfile />} />
         <Route path='/admindashboard' element={<AdminDashboard />} />
         <Route path="/splashscreen" element={<MainPart />} />

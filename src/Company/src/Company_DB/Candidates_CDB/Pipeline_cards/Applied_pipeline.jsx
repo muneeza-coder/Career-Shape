@@ -27,7 +27,7 @@ const Applied=(props)=>{
                                     </div>
                                 </div>
                                 <div className={`font-bold text-sm  p-2 rounded-full flex flex-wrap items-center justify-center
-                                    ${props.percentage<=60?"bg-amber-100 text-amber-500":"bg-green-100 text-green-600"}`}>{props.Matchpercentage}% match</div>
+                                    ${props.percentage<=60?"bg-amber-100 text-[#E39A12]":"bg-green-100 text-[#16B890]"}`}>{props.Matchpercentage}% match</div>
 
                             </div>
                         </div>

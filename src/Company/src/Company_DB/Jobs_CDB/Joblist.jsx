@@ -28,14 +28,14 @@ const JobL=()=>{
                                 <h3 className="text-sm text-[#6B7391]">{elem.req_emp} Candidates</h3>
                                 <div className ="flex flex-row gap-1">
                                     {elem.skills.map((el ,index)=>{
-                                      return <h5 key={index} className="bg-blue-100 text-[#3D5AFE] text-[13px] px-1 rounded ">{el}</h5>
+                                      return <h5 key={index} className="bg-[#E8ECFF] text-[#3D5AFE] text-[13px] px-1 rounded ">{el}</h5>
                                     })}
                                 </div>   
 
                                 
                             </div>
                             <div className='flex justify-end items-end sm:justify-center sm:items-center'>
-                                <button className=' flex justify-center items-center rounded-xl bg-blue-100 text-[#3D5AFE] px-5 py-3 text-[15px]  font-semibold  hover:shadow-xl hover:shadow-[#4A3AFF]/20 hover:scale-95'>Remove</button>
+                                <button className=' flex justify-center items-center rounded-xl bg-[#E8ECFF] text-[#3D5AFE] px-5 py-3 text-[15px]  font-semibold  hover:shadow-xl hover:shadow-[#4A3AFF]/20 hover:scale-95'>Remove</button>
                             </div>
 
                             </div>

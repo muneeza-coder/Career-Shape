@@ -16,16 +16,16 @@ const Profile=()=>{
 
             <div  className='bg-white w-full flex flex-col sm:flex-row justify-between border border-gray-200 border-l-4  border-l-[#3D5AFE] px-2 py-4  lg:p-4 rounded-xl '>
                 <div className='flex flex-row  lg:p-2'>
-                    <div className=' w-20 h-20 md:w-23 md:h-23 lg:w-27 lg:h-27 text-4xl flex flex-nowrap shrink-0 bg-blue-200 text-[#1B2340] rounded-full p-4 items-center justify-center' >
-                        <h1 >BB</h1>
+                    <div className=' w-20 h-20 md:w-23 md:h-23 lg:w-27 lg:h-27 text-4xl flex flex-nowrap shrink-0 bg-blue-200 text-[#1B2340] rounded-full p-3 items-center justify-center' >
+                        <h1 className='font-semibold' >BB</h1>
                     </div>
                     <div className='flex flex-col px-2 xl:px-4 py-2 gap-2'>
                         <h3 className='text-[#1B2340] text-2xl font-bold'>Company Name</h3>
                         <h3 className='text-[#6B7391]'>Company Type</h3>
                      
                         <div className='flex flex-row gap-2 '>
-                            <h4 className='bg-amber-100 rounded text-amber-500 px-2 py-1 text-[80%] '>Company/HR</h4>
-                            <h4 className='bg-blue-100 rounded text-blue-500 px-2 py-1 text-[80%]'>Active</h4>
+                            <h4 className='bg-amber-100 rounded text-amber-600 px-2 py-1 text-[80%] '>Company/HR</h4>
+                            <h4 className='bg-green-100 rounded text-green-600 px-2 py-1 text-[80%]'>Active</h4>
                         </div>
                     </div>
                 </div>

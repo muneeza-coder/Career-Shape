@@ -2,6 +2,7 @@ import React, { useContext } from 'react'
 import { useState } from 'react'
 import { Context } from '../../Company_Context/Company_Context.jsx'
 import Ask_AI from './Cards/Ask_AI.jsx'
+import Job_writer from './Cards/Job_description_writer.jsx'
 import { useNavigate } from 'react-router-dom'
 
 const MainAIAgent=()=>{
@@ -38,7 +39,8 @@ const MainAIAgent=()=>{
                 </div>
             </div>
             <div className='w-full'>
-                <div><Ask_AI/></div>
+                <div className={`${AI_mode_selection==='Ask AI'?"":"hidden"}`}><Ask_AI/></div>
+                <div className={`${AI_mode_selection==='Job description'?"":"hidden"}`}><Job_writer/></div>
 
             </div>
                
