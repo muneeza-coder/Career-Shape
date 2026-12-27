@@ -2,7 +2,7 @@ import React from 'react'
 
 const Card3right = () => {
     return (
-        <div className='w-full flex flex-col  gap-3 lg:w-1/2 lg:flex-col justify-between' >
+        <div className='w-full flex flex-col  gap-3 lg:w-1/2 lg:flex-col ' >
             <div className='px-4 py-6 flex flex-col gap-3  border border-gray-300 rounded-xl bg-white'>
                 <h3 className='text-[#1B2340] text-lg font-bold mb-5'>Account and security</h3>
                 <div className='flex justify-between items-center pb-3 border-b border-gray-300'>

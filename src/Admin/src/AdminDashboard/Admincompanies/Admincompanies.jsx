@@ -72,7 +72,6 @@ import { useContext } from 'react'
 const Admincompanies = () => {
     const { searchComp, setsearchComp, allcards, setallcards, verfied, setverified, showCards, setshowCards, pending, setpending, rejected, setrejected } = useContext(AdminContexts)
     const [selected, setselected] = useState("all")
-
     return (
         <div className='flex flex-col px-8 py-20 gap-4 w-full mb-20'>
             <div className='flex flex-col gap-2'>
@@ -83,6 +82,7 @@ const Admincompanies = () => {
                 {/* <input type="text" placeholder="Search companies" className="border border-gray-200 rounded-xl p-3 w-80 md:w-100 outline-none focus:shadow-[0_0_8px_#3D5AFE] focus:border-focus:border-[#3D5AFE]"></input> */}
                 {/* <input type="text" placeholder="Search companies" className="border-2 border-gray-200 rounded-xl p-3 w-80 md:w-100 outline-none  focus:border focus:ring-2  focus:border-[#3D5AFE]/50"></input> */}
                 <input
+
                     type="text"
                     value={searchComp}
                     onChange={(e) => {
@@ -90,7 +90,7 @@ const Admincompanies = () => {
                         console.log(searchComp)
                     }}
                     placeholder="Search companies"
-                    className="  w-80 md:w-[400px] "
+                    className="  w-80 md:w-[400px] rounded-xl p-3 text-[16px]"
                 />
                 <div className="flex gap-3">
                     <button onClick={() => {

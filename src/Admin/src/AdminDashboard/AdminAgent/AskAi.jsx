@@ -1,8 +1,11 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import Group9 from "../../../../assets/Group9.svg"
 import QuestionsAsk from './QuestionsAsk'
-
+import { useState } from 'react'
+import { AgentContext } from '../AdminContext/AdminAgentContext'
 const AskAi = () => {
+    const [removeChat, setremoveChat] = useState(false)
+    const { showans, setshowans } = useContext(AgentContext)
     return (
         <div className="w-full px-30 flex flex-col gap-3">
             <div className="flex justify-between items-center bg-white rounded-2xl px-5 py-4 w-full border-t-5 border-[#3D5AFE]">
@@ -13,11 +16,15 @@ const AskAi = () => {
                         <p className="text-sm text-[#6B7391]">Your intelligent assisstant for recruitment, job managment, skill matching and system support  </p>
                     </div>
                 </div>
-                <button className="text-[#1B2340] font-bold text-[15px] rounded-full h-10 w-33  bg-[#E8ECFF]">+New Chat</button>
+                <button onClick={() => {
+                    setremoveChat(true)
+                    setshowans(false)
+                }} className="text-[#1B2340] font-bold text-[15px] rounded-full h-10 w-33  bg-[#E8ECFF]">+New Chat</button>
             </div>
-            <div className="flex justify-between items-center bg-white rounded-2xl px-5 py-4 w-full">
-                <QuestionsAsk />
+            <div className="flex justify-between items-center bg-white rounded-2xl py-4 w-full">
+                <QuestionsAsk removeChat={removeChat} setremoveChat={setremoveChat} />
             </div>
+
         </div>
     )
 }

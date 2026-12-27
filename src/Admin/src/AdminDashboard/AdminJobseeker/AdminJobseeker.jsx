@@ -9,6 +9,7 @@ import MainAppliacntsCard from './MainAppliacntsCard '
 const AdminJobseeker = () => {
 
     const { disablej, setdisablej, activej, setactivej, allj, setallj, showCardsj, setshowCardsj, search, setsearch } = useContext(jobseekeradcontext)
+
     return (
         //         <div className='flex flex-col px-8 py-20 gap-4 w-full mb-20 '>
         <div className='flex flex-col px-8 py-20 gap-4 w-full min-w-0 overflow-x-hidden mb-20'>
@@ -19,11 +20,11 @@ const AdminJobseeker = () => {
             </div>
             <Card1 />
             <div className="flex gap-3  flex-col lg:flex-row lg:items-center">
-                <input className="  w-80 md:w-[400px] " value={search}
+                <input className="  w-80 md:w-[400px] rounded-xl p-3 text-[16px]" value={search}
                     onChange={(e) => {
                         setsearch(e.target.value)
                         console.log(search)
-                    }} type="text" placeholder="search by name or email"></input>
+                    }} type="text" placeholder="search by name or email" ></input>
                 <div className="flex gap-3">
                     <button className={`flex flex-wrap rounded-full h-8 px-3 justify-center items-center text-xs  font-extrabold ${showCardsj === "all" ? "border-none bg-[#3D5AFE] text-white" : "border border-[#3D5AFE] text-[#3D5AFE]"}`} onClick={() => {
                         setshowCardsj("all")

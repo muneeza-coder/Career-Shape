@@ -10,6 +10,7 @@ const AdminDashboard = () => {
                 <div className='flex'>
                     <SidebarAdmin />
                 </div>
+
             </JobseekerContext>
 
         </AdminContext>
