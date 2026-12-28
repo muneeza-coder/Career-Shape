@@ -1,7 +1,7 @@
 import React, { useContext } from 'react'
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import JobBasic from './JobPostCards/JobBasic.jsx'
+import JobBasic from './JobPostCards/JobBasic1.jsx'
 import JobInfoCard from './JobPostCards/JobInfoCard.jsx'
 import logo from '../../../../assets/logo1.svg'
 import { Context } from '../../Company_Context/Company_Context'

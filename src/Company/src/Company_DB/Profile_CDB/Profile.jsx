@@ -1,9 +1,10 @@
-import React, { useState } from 'react'
+import React, { useContext, useState } from 'react'
+import { Context } from '../../Company_Context/Company_Context.jsx'
 import Stats_Card from './Profile_Cards_CDB/Profile_Stats_card'
 import Company_Information from './Profile_Cards_CDB/Company_Information'
 import Account from './Profile_Cards_CDB/Account_Info_card'
 const Profile=()=>{
-    const[edit,setEdit]=useState("not")
+    const{company_info_edit,setCompany_info_edit}=useContext(Context)
    
     return(
         <div className='h-screen w-full flex flex-col gap-5 px-5  md:px-10 py-15 pb-30'>
@@ -30,19 +31,19 @@ const Profile=()=>{
                     </div>
                 </div>
                 <div className='flex items-center flex-row  md:flex-col lg:flex-row  justify-end sm:justify-center gap-2 '>
-                     <button className={`${edit==="click" ? "  hover:shadow-xl hover:shadow-[#4A3AFF]/20 hover:scale-95 text-[#3D5AFE] bg-blue-100  px-4 py-3 rounded-xl  text-sm font-semibold":"hidden"}`} 
+                     <button className={`${company_info_edit==="click" ? "  hover:shadow-xl hover:shadow-[#4A3AFF]/20 hover:scale-95 text-[#3D5AFE] bg-blue-100  px-4 py-3 rounded-xl  text-sm font-semibold":"hidden"}`} 
                      onClick={()=>{
-                        setEdit("not")
+                        setCompany_info_edit("not")
                      }}
                    >Cancel</button>
-                   <button className={`${edit==="not" ? " hover:shadow-xl hover:shadow-[#4A3AFF]/20 hover:scale-95  bg-[#3D5AFE] text-white  px-4 py-3 rounded-xl  text-sm font-semibold":"hidden"}`}
+                   <button className={`${company_info_edit==="not" ? " hover:shadow-xl hover:shadow-[#4A3AFF]/20 hover:scale-95  bg-[#3D5AFE] text-white  px-4 py-3 rounded-xl  text-sm font-semibold":"hidden"}`}
                      onClick={()=>{
-                        setEdit("click")
+                        setCompany_info_edit("click")
                      }}
                    >Edit profile</button>
-                   <button className={`${edit==="click" ? "  hover:shadow-xl hover:shadow-[#4A3AFF]/20 hover:scale-95 bg-[#3D5AFE] text-white shrink-0 px-4 py-3 rounded-xl  text-sm font-semibold":"hidden"}`}
+                   <button className={`${company_info_edit==="click" ? "  hover:shadow-xl hover:shadow-[#4A3AFF]/20 hover:scale-95 bg-[#3D5AFE] text-white shrink-0 px-4 py-3 rounded-xl  text-sm font-semibold":"hidden"}`}
                      onClick={()=>{
-                        setEdit("not")
+                        setCompany_info_edit("not")
                      }}
                    >Save changes</button>
                 </div>
@@ -59,7 +60,7 @@ const Profile=()=>{
                 
       <div className='w-full flex flex-col md:flex-row gap-5'>
             <div className='w-full lg:w-1/2 '>
-                        <Company_Information edit/>      
+                        <Company_Information />      
             </div>
 
             <div className=' w-full lg:w-1/2 h-fit flex flex-col gap-3 p-3 bg-white rounded-xl border border-gray-200'>

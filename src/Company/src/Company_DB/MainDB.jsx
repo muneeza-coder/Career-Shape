@@ -29,7 +29,7 @@ const Sidebar=()=>{
     return(
         
          <div className='flex fixed w-full h-screen'> 
-         <div className={`${PostJob_active==='Not'?"w-full flex":"hidden"}`}>
+         <div className={`${PostJob_active==='Not'?"w-full flex h-full":"hidden"}`}>
                 <div 
              className='md:w-57.5 overflow-x-auto  overflow-y-hidden w-full gap-1 justify-evenly md:justify-start  z-50 bg-white md:h-screen md:overflow-y-auto fixed bottom-0 md:overflow-x-visible md:bottom-auto md:top-0 left-0 md:py-6 px-3 py-3 flex flex-row  flex-nowrap md:flex-col md:gap-3'
             // 'md:w-[230px] w-full gap-1 justify-evenly md:justify-start flex-nowrap z-50 bg-blue-500 md:h-screen md:overflow-y-auto fixed bottom-0 md:overflow-x-visible md:bottom-auto md:top-0 left-0 md:py-6 px-3 py-3 flex flex-row  flex-nowrap md:flex-col md:gap-3'
@@ -121,24 +121,24 @@ const Sidebar=()=>{
                 
             
             </div>  
-            <div className={`${Tab==='Profile'?" flex w-full md:ml-60":"hidden"}`} >
+            <div className={`${Tab==='Profile'?" flex w-full h-screen md:ml-60":"hidden"}`} >
                 <Profile />
              </div>
-            <div className={`${Tab==='Overview'?" flex w-full md:ml-60":"hidden"}`}>
+            <div className={`${Tab==='Overview'?" flex w-full h-screen md:ml-60":"hidden"}`}>
                 <Overview/>
             </div>
-            <div className={`${Tab==='Candidates'?" flex w-full md:ml-60":"hidden"}`}>
+            <div className={`${Tab==='Candidates'?" flex w-full h-screen md:ml-60":"hidden"}`}>
                 <Candidates/>
              </div>
-            <div className={`${Tab==='Jobs'?" flex w-full md:ml-60":"hidden"}`}>
+            <div className={`${Tab==='Jobs'?" flex w-full h-screen md:ml-60":"hidden"}`}>
                 <Jobs/>
             </div>
-            <div className={`${Tab==='AI Agent'?" flex w-full md:ml-60":"hidden"}`}>
+            <div className={`${Tab==='AI Agent'?" flex w-full h-screen md:ml-60":"hidden"}`}>
                 <AIAgent/>
             </div>
          </div>
             
-               <div className={`${PostJob_active==='Active'?" flex w-full ":"hidden"}`}>
+               <div className={`${PostJob_active==='Active'?" flex w-full h-screen":"hidden"}`}>
                 <Post_job/>
                   </div>
                 
