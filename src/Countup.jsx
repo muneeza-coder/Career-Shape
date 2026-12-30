@@ -5,6 +5,7 @@ function CountUp({ users }) {//users is here props
     const [count, setCount] = useState(0);
 
     useEffect(() => {
+        setCount(0)
         const interval = setInterval(() => {
 
             setCount((prev) => {
